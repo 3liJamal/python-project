@@ -1,0 +1,100 @@
+S151,Ramallah,Jenin,215,Pending
+S152,Nablus,Hebron,360,Delivered
+S153,Gaza,Rafah,420,In Transit
+S154,Jericho,Bethlehem,510,Delivered
+S155,Hebron,Gaza,295,Pending
+S156,Jenin,Tulkarm,335,Delivered
+S157,Rafah,Jerusalem,260,In Transit
+S158,Bethlehem,Nablus,445,Delivered
+S159,Jerusalem,Jericho,175,Pending
+S160,Tulkarm,Ramallah,385,Delivered
+S161,Gaza,Nablus,240,In Transit
+S162,Ramallah,Hebron,520,Delivered
+S163,Hebron,Rafah,205,Pending
+S164,Nablus,Jenin,470,Delivered
+S165,Bethlehem,Jerusalem,320,In Transit
+S166,Jenin,Gaza,430,Delivered
+S167,Jericho,Rafah,180,Pending
+S168,Rafah,Jenin,255,In Transit
+S169,Tulkarm,Hebron,390,Delivered
+S170,Jerusalem,Gaza,505,Delivered
+S171,Ramallah,Bethlehem,225,Pending
+S172,Gaza,Ramallah,340,In Transit
+S173,Hebron,Jerusalem,560,Delivered
+S174,Jenin,Rafah,280,Pending
+S175,Bethlehem,Tulkarm,315,Delivered
+S176,Nablus,Ramallah,495,Delivered
+S177,Jericho,Gaza,260,In Transit
+S178,Rafah,Hebron,300,Delivered
+S179,Jerusalem,Nablus,155,Pending
+S180,Tulkarm,Jenin,445,Delivered
+S181,Gaza,Jericho,215,Pending
+S182,Ramallah,Jerusalem,365,In Transit
+S183,Hebron,Nablus,525,Delivered
+S184,Jenin,Bethlehem,250,Pending
+S185,Bethlehem,Ramallah,410,Delivered
+S186,Nablus,Gaza,350,In Transit
+S187,Jericho,Hebron,295,Delivered
+S188,Rafah,Bethlehem,205,Pending
+S189,Jerusalem,Rafah,470,Delivered
+S190,Tulkarm,Gaza,375,In Transit
+S191,Gaza,Hebron,255,Pending
+S192,Ramallah,Tulkarm,430,Delivered
+S193,Hebron,Ramallah,310,In Transit
+S194,Jenin,Jericho,285,Delivered
+S195,Bethlehem,Jenin,345,Delivered
+S196,Nablus,Rafah,520,Delivered
+S197,Jericho,Nablus,165,Pending
+S198,Rafah,Ramallah,405,In Transit
+S199,Jerusalem,Bethlehem,480,Delivered
+S200,Tulkarm,Jerusalem,295,Pending
+S201,Gaza,Jenin,355,Delivered
+S202,Ramallah,Gaza,260,In Transit
+S203,Hebron,Bethlehem,540,Delivered
+S204,Jenin,Hebron,210,Pending
+S205,Bethlehem,Jericho,385,Delivered
+S206,Nablus,Jenin,305,In Transit
+S207,Jericho,Rafah,455,Delivered
+S208,Rafah,Jericho,235,Pending
+S209,Jerusalem,Ramallah,390,Delivered
+S210,Tulkarm,Rafah,275,In Transit
+S211,Gaza,Bethlehem,315,Delivered
+S212,Ramallah,Jericho,185,Pending
+S213,Hebron,Jenin,465,Delivered
+S214,Jenin,Ramallah,340,In Transit
+S215,Bethlehem,Rafah,295,Pending
+S216,Nablus,Jerusalem,525,Delivered
+S217,Jericho,Tulkarm,205,Pending
+S218,Rafah,Nablus,360,In Transit
+S219,Jerusalem,Gaza,510,Delivered
+S220,Tulkarm,Bethlehem,245,Pending
+S221,Gaza,Jerusalem,335,Delivered
+S222,Ramallah,Nablus,415,In Transit
+S223,Hebron,Gaza,585,Delivered
+S224,Jenin,Tulkarm,175,Pending
+S225,Bethlehem,Hebron,455,Delivered
+S226,Nablus,Ramallah,265,In Transit
+S227,Jericho,Jenin,305,Delivered
+S228,Rafah,Gaza,195,Pending
+S229,Jerusalem,Hebron,520,Delivered
+S230,Tulkarm,Ramallah,330,In Transit
+S231,Gaza,Rafah,260,Pending
+S232,Ramallah,Hebron,480,Delivered
+S233,Hebron,Jericho,315,In Transit
+S234,Jenin,Gaza,405,Delivered
+S235,Bethlehem,Nablus,230,Pending
+S236,Nablus,Bethlehem,575,Delivered
+S237,Jericho,Jerusalem,260,In Transit
+S238,Rafah,Jenin,325,Delivered
+S239,Jerusalem,Rafah,240,Pending
+S240,Tulkarm,Jenin,465,Delivered
+S241,Gaza,Ramallah,285,In Transit
+S242,Ramallah,Gaza,205,Pending
+S243,Hebron,Nablus,505,Delivered
+S244,Jenin,Bethlehem,350,In Transit
+S245,Bethlehem,Jerusalem,295,Pending
+S246,Nablus,Hebron,495,Delivered
+S247,Jericho,Ramallah,235,Pending
+S248,Rafah,Bethlehem,375,In Transit
+S249,Jerusalem,Tulkarm,540,Delivered
+S250,Tulkarm,Hebron,265,Pending

@@ -1,0 +1,10 @@
+Shipment Report
+-----------------
+Total Shipments: 100
+
+Shipments by Status:
+- Pending: 29
+- Delivered: 46
+- In Transit: 25
+
+Average Shipment Weight: 347.80
